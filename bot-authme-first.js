@@ -4,7 +4,7 @@ const { pathfinder, Movements, goals } = require('mineflayer-pathfinder');
 // Configuration - Edit these values for your server
 const config = {
   server: {
-    host: 'play.wisepvp.qd.je', // Change to your server IP
+    host: 'acorezero.qzz.io', // Change to your server IP
     port: 20048,
     version: '1.20.4' // Change to your server version
   },
