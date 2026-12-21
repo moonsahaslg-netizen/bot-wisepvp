@@ -17,6 +17,7 @@ const config = {
   serverCommands: {
     enabled: true,
     joinServer: '/server survival', // Command to join specific server AFTER AuthMe
+    afkCommand: '/afk', // Command the bot sends every time it starts its AFK activities
     delay: 3000 // Wait 3 seconds after AuthMe before sending server command
   },
   features: {
@@ -323,6 +324,12 @@ function startBotActivities() {
   }
   
   console.log('🎮 Starting bot activities on survival server...');
+
+  // Always run the AFK command
+  if (config.serverCommands.afkCommand) {
+    bot.chat(config.serverCommands.afkCommand);
+    console.log(`📤 Sent AFK command: ${config.serverCommands.afkCommand}`);
+  }
   
   // Move to specified coordinates
   if (config.features.movement.enabled) {
